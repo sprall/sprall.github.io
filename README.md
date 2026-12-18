@@ -1,2 +1,0 @@
-# sprall.github.io
-website
